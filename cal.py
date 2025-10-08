@@ -41,4 +41,6 @@ def calculator():
 
         else:
             print("Invalid operation! Please try again.")
+calculator()
+
         
